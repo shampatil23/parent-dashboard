@@ -1,0 +1,8 @@
+
+{
+  "name": "BalMitra – Parental Safety Dashboard",
+  "description": "A real-time emergency command center for parents to monitor child safety, emotional wellness, and device status using live Firebase data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
